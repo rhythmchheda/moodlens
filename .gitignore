@@ -1,0 +1,24 @@
+# Node / React
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Env / Secrets
+.env
+*.env
+moodlens-backend/.env
+moodlens-frontend/.env
+
+# IDE / OS junk
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
