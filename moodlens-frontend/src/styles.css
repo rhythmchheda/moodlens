@@ -1,0 +1,37 @@
+body {
+  transition: background 0.4s, color 0.4s;
+}
+
+.emotion-box {
+  background: rgba(20, 20, 20, 0.7);
+  border: 2px solid;
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 20px;
+  backdrop-filter: blur(10px);
+}
+
+.suggest-btn {
+  margin-top: 20px;
+  padding: 12px 22px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  color: white;
+  transition: 0.25s;
+}
+
+.suggest-btn:hover {
+  transform: scale(1.06);
+}
+
+.app-title {
+  transition: color 0.4s;
+}
+
+.quote-text {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  opacity: 0.9;
+}

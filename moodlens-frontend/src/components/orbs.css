@@ -1,0 +1,38 @@
+.orbs-container {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  z-index: -1;
+}
+
+.orb {
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  border-radius: 50%;
+  filter: blur(140px);
+  animation: float 18s infinite ease-in-out;
+}
+
+.orb1 {
+  top: 10%;
+  left: -10%;
+}
+
+.orb2 {
+  bottom: 5%;
+  right: -10%;
+  animation-delay: 4s;
+}
+
+.orb3 {
+  top: 40%;
+  right: 20%;
+  animation-delay: 8s;
+}
+
+@keyframes float {
+  0% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-60px) translateX(40px); }
+  100% { transform: translateY(0px) translateX(0px); }
+}
